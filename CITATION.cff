@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or its painting set, please cite it as below."
+title: "Minimal Group Paradigm: Klee vs. Kandinsky (oTree)"
+type: software
+authors:
+  - family-names: "Villarroel-Riquelme"
+    given-names: "Francisco"
+repository-code: "https://github.com/francisco-vr/minimal-group-klee-kandinsky"
+license: GPL-3.0
+date-released: "2026-12-19"
+keywords:
+  - minimal group paradigm
+  - social identity
+  - intergroup behavior
+  - Klee
+  - Kandinsky
+  - oTree
+  - experimental economics
+references:
+  - type: article
+    authors:
+      - family-names: "Tajfel"
+        given-names: "Henri"
+      - family-names: "Billig"
+        given-names: "Michael G."
+      - family-names: "Bundy"
+        given-names: "R. P."
+      - family-names: "Flament"
+        given-names: "Claude"
+    title: "Social categorization and intergroup behaviour"
+    journal: "European Journal of Social Psychology"
+    volume: 1
+    issue: 2
+    start: 149
+    end: 178
+    year: 1971
+    doi: "10.1002/ejsp.2420010202"

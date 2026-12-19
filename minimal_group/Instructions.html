@@ -1,0 +1,15 @@
+{{ block title }}{{ t.instructions_title }}{{ endblock }}
+
+{{ block styles }}
+<link rel="stylesheet" href="{{ static 'minimal_group.css' }}">
+{{ endblock }}
+
+{{ block content }}
+<div class="instructions">
+    {{ for paragraph in t.instructions }}
+    <p>{{ paragraph }}</p>
+    {{ endfor }}
+</div>
+
+{{ next_button }}
+{{ endblock }}

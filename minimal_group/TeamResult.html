@@ -1,0 +1,19 @@
+{{ block title }}{{ t.result_title }}{{ endblock }}
+
+{{ block styles }}
+<link rel="stylesheet" href="{{ static 'minimal_group.css' }}">
+{{ endblock }}
+
+{{ block content }}
+<div class="team-box team-{{ player.team }}">
+    {{ if player.team == C.KANDINSKY }}
+    <p>{{ t.result_kandinsky }}</p>
+    <p>{{ t.team_kandinsky }}</p>
+    {{ else }}
+    <p>{{ t.result_klee }}</p>
+    <p>{{ t.team_klee }}</p>
+    {{ endif }}
+</div>
+
+{{ next_button }}
+{{ endblock }}

@@ -1,0 +1,24 @@
+{{ block title }}{{ title }}{{ endblock }}
+
+{{ block styles }}
+<link rel="stylesheet" href="{{ static 'minimal_group.css' }}">
+{{ endblock }}
+
+{{ block content }}
+<p class="pair-question">{{ t.pair_question }}</p>
+
+{{ formfield_errors field }}
+
+<div class="pair-container">
+    <button type="submit" name="{{ field }}" value="{{ left.value }}" class="painting-button">
+        <img src="{{ static left.image }}" alt="A">
+        <span class="overlay">A</span>
+        <span class="label">A</span>
+    </button>
+    <button type="submit" name="{{ field }}" value="{{ right.value }}" class="painting-button">
+        <img src="{{ static right.image }}" alt="B">
+        <span class="overlay">B</span>
+        <span class="label">B</span>
+    </button>
+</div>
+{{ endblock }}
